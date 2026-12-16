@@ -1,0 +1,5 @@
+runs/
+data_squad/
+__pycache__/
+*.pt
+*.log
