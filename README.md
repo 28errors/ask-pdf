@@ -4,9 +4,6 @@ We stuffed a language model into a PDF. Open it in Chrome, type a question, pres
 
 ![The demo page](docs/img/front-page.png)
 
-![An answer](docs/img/answer-fifo-queue.png)
-
-![A question the book does not cover](docs/img/refuses-off-topic.png)
 
 ## How it works
 
